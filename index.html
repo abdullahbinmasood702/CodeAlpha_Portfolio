@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — Aspiring Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <a href="#hero" class="logo">&lt;AR/&gt;</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" class="nav-link">about</a></li>
+    <li><a href="#skills" class="nav-link">skills</a></li>
+    <li><a href="#projects" class="nav-link">projects</a></li>
+    <li><a href="#contact" class="nav-link">contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Hello, my name is</p>
+    <h1>Alex Rivera</h1>
+    <div class="terminal">
+      <div class="terminal-bar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-amber"></span>
+        <span class="dot dot-green"></span>
+        <span class="terminal-title">about-me.js</span>
+      </div>
+      <div class="terminal-body">
+        <span class="line1">const developer = {</span>
+        <span id="typedLine" class="typed-line"></span><span class="cursor">|</span>
+      </div>
+    </div>
+    <p class="hero-sub">Aspiring software developer who loves turning ideas into clean, working interfaces.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">↓</a>
+</header>
+
+<main>
+  <section id="about" class="section reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a computer science student who enjoys building things for the web — from small interactive tools to full page layouts. I like the moment a design idea turns into working code, and I'm currently sharpening my front-end skills through hands-on projects and internships.</p>
+        <p>When I'm not coding, I'm usually reading about new JavaScript features, sketching UI ideas, or debugging something I broke an hour ago.</p>
+        <a href="#" class="btn btn-outline" download>Download Résumé</a>
+      </div>
+      <div class="about-card">
+        <ul class="about-facts">
+          <li><span>Focus</span>Front-End Development</li>
+          <li><span>Currently</span>CodeAlpha Frontend Intern</li>
+          <li><span>Learning</span>React & TypeScript</li>
+          <li><span>Based in</span>Remote / Open to relocate</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><span class="skill-icon">🌐</span><h3>HTML5</h3><p>Semantic, accessible markup</p></div>
+      <div class="skill-card"><span class="skill-icon">🎨</span><h3>CSS3</h3><p>Flexbox, Grid, animations</p></div>
+      <div class="skill-card"><span class="skill-icon">⚡</span><h3>JavaScript</h3><p>DOM, ES6+, async logic</p></div>
+      <div class="skill-card"><span class="skill-icon">📱</span><h3>Responsive Design</h3><p>Mobile-first layouts</p></div>
+      <div class="skill-card"><span class="skill-icon">🔧</span><h3>Git & GitHub</h3><p>Version control, collaboration</p></div>
+      <div class="skill-card"><span class="skill-icon">🧩</span><h3>Problem Solving</h3><p>Breaking down real tasks</p></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-media" style="background-image:url('https://picsum.photos/seed/proj1/600/400')"></div>
+        <div class="project-body">
+          <h3>Calcura — Calculator App</h3>
+          <p>A keyboard-friendly calculator built with vanilla JS, featuring animated keys and safe error handling.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-links">
+            <a href="#">Live Demo →</a>
+            <a href="#">Source Code →</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-media" style="background-image:url('https://picsum.photos/seed/proj2/600/400')"></div>
+        <div class="project-body">
+          <h3>Image Gallery</h3>
+          <p>A responsive lightbox gallery with category filters and smooth image transitions.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-links">
+            <a href="#">Live Demo →</a>
+            <a href="#">Source Code →</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-media" style="background-image:url('https://picsum.photos/seed/proj3/600/400')"></div>
+        <div class="project-body">
+          <h3>This Portfolio</h3>
+          <p>The site you're looking at right now — built to showcase my front-end fundamentals.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-links">
+            <a href="#">Source Code →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="contact-sub">Have an opportunity, a project, or just want to say hi? My inbox is open.</p>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+      </div>
+      <label>
+        <span>Message</span>
+        <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="social-links">
+    <a href="#" aria-label="GitHub">GitHub</a>
+    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+    <a href="#" aria-label="Email">Email</a>
+  </div>
+  <p>Designed & built by Alex Rivera — CodeAlpha Frontend Development Internship</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
