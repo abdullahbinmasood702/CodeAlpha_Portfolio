@@ -8,7 +8,7 @@ A responsive personal portfolio site built with vanilla **HTML, CSS, and JavaScr
 
 ## 🔗 Live Preview
 
-*(Add your GitHub Pages / Netlify link here after deploying — see "Deploying" below)*
+[*(Add your GitHub Pages / Netlify link here after deploying — see "Deploying" below)*](https://abdullahbinmasood702.github.io/CodeAlpha_Portfolio/)
 
 ## ✨ Features
 
